@@ -162,6 +162,50 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     bio: "Passionate technologist teaching programming from visual algorithmic problem solving to OOPs, SQL and DSA in Class 12.",
     avatarUrl: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&auto=format&fit=crop&q=80",
     achievement: "Available in Online Mode only"
+  },
+  {
+    id: "fac-8",
+    name: "Mrs. Aritree Das Mukherjee",
+    role: "Senior Faculty - English Language & Mass-Communication",
+    subjects: ["English (Class 5-12)", "Grammar, Comprehension & Public Speaking"],
+    qualification: "M.A. in Mass-Communication (English Medium), B.Ed. in English Major",
+    experience: "10+ Years Exp in ICSE affiliated School",
+    bio: "Specialist in transforming students' expressive writing, grammar precision, and confident English elocution.",
+    avatarUrl: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&auto=format&fit=crop&q=80",
+    achievement: "Average English Board score of 92.6% across batches"
+  },
+  {
+    id: "fac-9",
+    name: "Mr. Ayan Dinda",
+    role: "Assistant Faculty - Pure Science",
+    subjects: ["Mathematics (Class 5-10)", "Physical/Life Science (Class 5-10)"],
+    qualification: "B.Sc. (Pass)",
+    experience: "7+ Years Exp in Teaching",
+    bio: "Highly dedicated and motivated for students in Math, Physical/Life Science subjects (Class 5-10).",
+    avatarUrl: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&auto=format&fit=crop&q=80",
+    achievement: "Average W.B./ English Board score of 94.6% across batches"
+  },
+  {
+    id: "fac-10",
+    name: "Mr. Subhadip Dinda",
+    role: "Assistant Faculty",
+    subjects: ["All Subjects (Class 1-5)"],
+    qualification: "H.S. and Diploma in Elementary Education (D.El.Ed.)",
+    experience: "7+ Years Exp in Teaching",
+    bio: "Highly dedicated and motivated for students in All Subjects (Class 1-5).",
+    avatarUrl: "https://images.unsplash.com/photo-1556157382-97eda2d62296?w=400&auto=format&fit=crop&q=80",
+    achievement: "Average W.B./ English Board score of 90.6% across batches"
+  },
+  {
+    id: "fac-11",
+    name: "Mrs. Purbasha Samanta",
+    role: "Assistant Faculty",
+    subjects: ["English, Bengali, Science & Math (Class 1-5)"],
+    qualification: "B.A. (English), B.Ed.",
+    experience: "3+ Years Exp in affiliated School",
+    bio: "Specialist in transforming students' confidence in English, Bengali, Science and Math (Class 1-5).",
+    avatarUrl: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&auto=format&fit=crop&q=80",
+    achievement: "Average English Board score of 92.6% across batches"
   }
 ];
 

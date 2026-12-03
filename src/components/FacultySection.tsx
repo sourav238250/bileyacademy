@@ -63,7 +63,7 @@ export const FacultySection: React.FC = () => {
                       {mentor.role}
                     </p>
                     <span className="inline-block text-[11px] text-slate-400 bg-slate-900 px-2 py-0.5 rounded border border-slate-800 mt-1">
-                      {mentor.experience} Exp
+                      {mentor.experience.includes('Exp') ? mentor.experience : `${mentor.experience} Exp`}
                     </span>
                   </div>
                 </div>
