@@ -201,7 +201,7 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
     name: "Mrs. Purbasha Samanta",
     role: "Assistant Faculty",
     subjects: ["English, Bengali, Science & Math (Class 1-5)"],
-    qualification: "B.A. (English), B.Ed.",
+    qualification: "M.A. (English), B.Ed.",
     experience: "3+ Years Exp in affiliated School",
     bio: "Specialist in transforming students' confidence in English, Bengali, Science and Math (Class 1-5).",
     avatarUrl: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&auto=format&fit=crop&q=80",
