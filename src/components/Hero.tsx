@@ -68,7 +68,7 @@ export const Hero: React.FC<HeroProps> = ({
             <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-black tracking-tight leading-[1.15] font-serif">
               {t('heroHeadlinePrefix', 'Mastery in Every Subject from')} <br className="hidden sm:inline" />
               <span className="bg-gradient-to-r from-amber-400 via-amber-300 to-orange-400 bg-clip-text text-transparent">
-                {t('heroHeadlineHighlight', 'Class 1 to Class 12')}
+                {t('heroHeadlineHighlight', 'Class II to Class XII')}
               </span>
             </h1>
 

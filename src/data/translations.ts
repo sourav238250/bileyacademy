@@ -326,7 +326,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
 
     heroBadge: "Awakening Potential • Inspired by Swami Vivekananda",
     heroHeadlinePrefix: "Mastery in Every Subject from",
-    heroHeadlineHighlight: "Class 2 to Class 12",
+    heroHeadlineHighlight: "Class II to Class XII",
     heroSubtitle: "Biley Academy delivers structured, concept-first coaching across Bengali, English, Mathematics, Science, Biology, Physics, Chemistry, and Computer Science / Application in Jamna, Pingla. Offline foundations for primary grades and Hybrid JEE & Board orientation for secondary & higher secondary.",
     heroCheck1: "Small Batches (15-18)",
     heroCheck2: "Hands-on Science Labs",
