@@ -290,7 +290,7 @@ export const Hero: React.FC<HeroProps> = ({
         <div className="mt-10 sm:mt-14 grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-5 border-t border-slate-800/80 pt-6">
           <div className="p-3.5 rounded-xl bg-slate-900/50 border border-slate-800/60 text-center">
             <div className="text-2xl sm:text-3xl font-black text-amber-400 font-serif">
-              {translations.statStudents}<sup className="text-xs text-amber-300/80 ml-0.5">*</sup>
+              {translations.statStudents}
             </div>
             <div className="text-xs sm:text-sm font-bold text-slate-200 mt-0.5">
               {translations.statStudentsLabel}
@@ -302,7 +302,7 @@ export const Hero: React.FC<HeroProps> = ({
 
           <div className="p-3.5 rounded-xl bg-slate-900/50 border border-slate-800/60 text-center">
             <div className="text-2xl sm:text-3xl font-black text-amber-400 font-serif">
-              {translations.statSuccess}<sup className="text-xs text-amber-300/80 ml-0.5">*</sup>
+              {translations.statSuccess}
             </div>
             <div className="text-xs sm:text-sm font-bold text-slate-200 mt-0.5">
               {translations.statSuccessLabel}
@@ -339,7 +339,9 @@ export const Hero: React.FC<HeroProps> = ({
 
         {/* Remark for 500+ / 98.4% Metrics */}
         <p className="mt-3 text-center text-[11px] sm:text-xs text-slate-400 italic">
-          <span className="text-amber-400 font-semibold not-italic">*</span>{' '}
+          <span className="text-amber-400 font-semibold not-italic">
+            {isBengali ? 'দ্রষ্টব্য:' : 'note:'}
+          </span>{' '}
           {isBengali
             ? '৫০০+ / ৯৮.৪% — শিক্ষকবৃন্দের সম্মিলিত শিক্ষাদান জীবনের সামগ্রিক সাফল্য'
             : "500+ / 98.4% — The cumulative outcome of the Mentors' teaching career"}
