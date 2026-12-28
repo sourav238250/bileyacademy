@@ -87,6 +87,17 @@ export const MISSION_VISION = {
 
 export const FACULTY_MEMBERS: FacultyMember[] = [
   {
+    id: "fac-0",
+    name: "Respected Amarendra Nath Santra",
+    role: "Retired Govt. Teacher",
+    subjects: ["Physics", "Mechanics & Electrodynamics", "Board & Foundation"],
+    qualification: "M.Sc. (Physics), B.Ed.",
+    experience: "",
+    bio: "Specializing in Mechanics, Electrodynamics, and Concept Clarity for Board & Foundation.",
+    avatarUrl: "",
+    achievement: "Retired Govt. Teacher • Physics Concept Clarity Mentor"
+  },
+  {
     id: "fac-1",
     name: "Mr. Sourav Dinda",
     role: "Founder & Academic Director (Computer Science & Science Lead)",

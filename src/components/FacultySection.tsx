@@ -52,7 +52,9 @@ export const FacultySection: React.FC = () => {
                         }}
                       />
                     ) : (
-                      <div className="w-full h-full bg-slate-800 rounded-xl" />
+                      <div className="w-full h-full bg-slate-800 rounded-xl flex items-center justify-center text-amber-400">
+                        <GraduationCap className="w-7 h-7" />
+                      </div>
                     )}
                   </div>
                   <div>
@@ -62,9 +64,11 @@ export const FacultySection: React.FC = () => {
                     <p className="text-xs font-semibold text-amber-400">
                       {mentor.role}
                     </p>
-                    <span className="inline-block text-[11px] text-slate-400 bg-slate-900 px-2 py-0.5 rounded border border-slate-800 mt-1">
-                      {mentor.experience.includes('Exp') ? mentor.experience : `${mentor.experience} Exp`}
-                    </span>
+                    {mentor.experience && (
+                      <span className="inline-block text-[11px] text-slate-400 bg-slate-900 px-2 py-0.5 rounded border border-slate-800 mt-1">
+                        {mentor.experience.includes('Exp') ? mentor.experience : `${mentor.experience} Exp`}
+                      </span>
+                    )}
                   </div>
                 </div>
 
